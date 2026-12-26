@@ -24,6 +24,10 @@ Trabajo práctico de Diseño de Sistemas, en un equipo de 9: gestión de donacio
 
 ## IA y datos
 
+### [Agente para los días de lluvia](https://github.com/ndelorte/agente-lluvia)
+Se le avisa que va a llover y propone cómo reprogramar los turnos de un club, con los mensajes ya redactados. El cálculo lo hace el código y una persona aprueba. Datos ficticios. De 28 avisos de prueba escritos con IA, unas reglas simples resolvieron 19 y el modelo, los otros 9.
+`TypeScript` `Claude Agent SDK` `MCP` `Vitest`
+
 ### [Asistente del reglamento](https://github.com/ndelorte/asistente-reglamento)
 Contesta sobre el reglamento de una liga de tenis citando el artículo, y el código comprueba que la cita exista. Lo evalué con 40 preguntas escritas con IA y separadas de las de ajuste: usar el texto entero dio menos errores que un RAG básico.
 `Python` `Claude` `BM25` `pytest`
