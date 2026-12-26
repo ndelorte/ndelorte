@@ -6,7 +6,7 @@ Estudiante de Ingeniería en Sistemas en la UTN FRBA (en 2027 curso materias de 
 
 [LinkedIn](https://www.linkedin.com/in/nicolas-delorte-72aa28228/) · [delorte85@gmail.com](mailto:delorte85@gmail.com)
 
-## Proyectos
+## En producción
 
 ### [Web y torneos de Parque Tenis Club](https://github.com/ndelorte/parque-tenis-club-liga-invierno)
 En producción: [parquetenisclub.com.ar](https://www.parquetenisclub.com.ar). Fixture, resultados, posiciones y ranking, que antes circulaban por grupos de WhatsApp. La organización carga los datos desde un panel.
@@ -16,9 +16,31 @@ En producción: [parquetenisclub.com.ar](https://www.parquetenisclub.com.ar). Fi
 El sistema interno del club: turnos, clases, torneos, cobros y caja. Reemplaza una planilla de Google Sheets e impide reservar dos veces la misma cancha, aunque dos personas lo intenten a la vez.
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Playwright`
 
+## Trabajo en equipo
+
 ### [DonaTrack](https://github.com/tsorren/DonaTrack-TP-DDS)
 Trabajo práctico de Diseño de Sistemas, en un equipo de 9: gestión de donaciones con microservicios. Trabajé sobre todo en el servicio de Donaciones, donde implementé la API GraphQL, y participé en Logística y en la interfaz web.
 `Java 21` `Spring Boot` `RabbitMQ` `PostgreSQL` `GraphQL`
+
+## IA y datos
+
+### [Asistente del reglamento](https://github.com/ndelorte/asistente-reglamento)
+Contesta sobre el reglamento de una liga de tenis citando el artículo, y el código comprueba que la cita exista. Lo evalué con 40 preguntas escritas con IA y separadas de las de ajuste: usar el texto entero dio menos errores que un RAG básico.
+`Python` `Claude` `BM25` `pytest`
+
+### [Servidor MCP para un club de tenis](https://github.com/ndelorte/mcp-club)
+Permite que un asistente de IA consulte turnos, canchas libres, liga y ranking. Son seis herramientas de solo lectura, con datos ficticios.
+`TypeScript` `MCP` `Zod` `Vitest`
+
+### [Ocupación de canchas](https://github.com/ndelorte/ocupacion-canchas)
+Un año de turnos sintéticos analizado en SQL: qué horarios quedan vacíos, cuánta plata se podría recuperar y cuándo conviene un descuento. Muestra el método, no un hallazgo.
+`SQL` `DuckDB` `Python`
+
+### [Ranking Elo](https://github.com/ndelorte/ranking-elo-circuito)
+¿El Elo predice mejor que el ranking por puntos? En 358 partidos del circuito acertó el 70,9 % contra el 66,1 %: un indicio, no una prueba firme. El porcentaje de victorias, más simple, acertó el 71,8 %.
+`Python` `pandas` `pytest`
+
+## App de iPhone
 
 ### [RallyScope](https://github.com/ndelorte/RallyScope)
 App de iPhone para llevar el marcador y las estadísticas de un partido de tenis, sin conexión. El partido se guarda como una lista de puntos y todo lo demás se calcula, así que deshacer o corregir un punto no rompe nada.
@@ -26,7 +48,7 @@ App de iPhone para llevar el marcador y las estadísticas de un partido de tenis
 
 ## Cómo trabajo
 
-Programo con asistencia de IA (Claude Code). En los README de mis tres proyectos propios lo aclaro, y cuento las decisiones técnicas y qué aprendí. En DonaTrack también trabajamos con asistencia de IA.
+Programo con asistencia de IA (Claude Code). En los README de mis proyectos propios lo aclaro, y cuento las decisiones técnicas y qué aprendí. En DonaTrack también trabajamos con asistencia de IA.
 
 ---
 
